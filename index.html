@@ -220,6 +220,25 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
  <p>Compassion. Dignity. Transparency.</p>
  <small>© 2026 Hope for Ukraine. Humanitarian project under development.</small>
 </footer>
+<script>
+function copyDonationAddress() {
+  const address = document.getElementById("walletAddress").innerText;
+  const message = document.getElementById("copyMessage");
 
+  navigator.clipboard.writeText(address)
+    .then(() => {
+      message.textContent = "Wallet address copied successfully!";
+    })
+    .catch(() => {
+      const field = document.createElement("textarea");
+      field.value = address;
+      document.body.appendChild(field);
+      field.select();
+      document.execCommand("copy");
+      field.remove();
+      message.textContent = "Wallet address copied!";
+    });
+}
+</script>
 </body>
 </html>
