@@ -260,13 +260,19 @@ async function updateDonations() {
       throw new Error("Invalid donation total");
     }
 
-    document.getElementById("totalDonations").textContent =
-      "$" + donations.toFixed(2);
+   document.getElementById("totalDonations").textContent =
+  "$" + donations.toFixed(2);
 
-    document.getElementById("totalSpending").textContent = "$0.00";
+document.getElementById("totalSpending").textContent = "$0.00";
 
-    document.getElementById("availableBalance").textContent =
-      "$" + donations.toFixed(2);
+const balance = Number(data.availableBalance);
+
+if (!Number.isFinite(balance)) {
+  throw new Error("Invalid wallet balance");
+}
+
+document.getElementById("availableBalance").textContent =
+  "$" + balance.toFixed(2);
 
   } catch (error) {
     console.error("Donation update failed:", error);
