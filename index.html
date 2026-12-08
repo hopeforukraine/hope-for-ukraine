@@ -218,7 +218,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
  <p>Compassion. Dignity. Transparency.</p>
  <small>© 2026 Hope for Ukraine. Humanitarian project under development.</small>
 </footer>
-
+<script>
 function copyDonationAddress() {
   const address = document.getElementById("walletAddress").innerText;
   const message = document.getElementById("copyMessage");
@@ -275,6 +275,6 @@ async function updateDonations() {
 
 updateDonations();
 setInterval(updateDonations, 60000);
-
+</script>
 </body>
 </html>
