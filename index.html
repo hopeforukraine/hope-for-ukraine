@@ -1,4 +1,6 @@
 
+:::writing{variant="standard" id="73182"}
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -72,6 +74,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
   <a href="#donate">Donate</a>
  </nav>
 </header>
+
 <section id="transparency" style="background:linear-gradient(180deg,#f3f8ff 0%,#ffffff 100%);padding:75px 20px;text-align:center;">
   <p style="color:#d6a51d;font-weight:800;letter-spacing:4px;font-size:14px;margin-bottom:14px;">TRUST MATTERS</p>
 
@@ -92,7 +95,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
 
     <div style="background:#fff;padding:35px 22px;border-radius:18px;border:1px solid #e5edf7;box-shadow:0 10px 30px rgba(24,59,99,.08);">
       <div style="font-size:13px;font-weight:700;color:#64748b;letter-spacing:1px;">TOTAL DOCUMENTED SPENDING</div>
-     <p id="totalSpending" style="font-size:clamp(42px,5vw,60px);font-weight:800;color:#1769d2;margin:22px 0 0;">$0.00</p>
+      <p id="totalSpending" style="font-size:clamp(42px,5vw,60px);font-weight:800;color:#1769d2;margin:22px 0 0;">$0.00</p>
     </div>
 
     <div style="background:#fff;padding:35px 22px;border-radius:18px;border:1px solid #e5edf7;box-shadow:0 10px 30px rgba(24,59,99,.08);">
@@ -102,7 +105,8 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
 
   </div>
 </section>
- <section id="donate" class="center" style="background:#f3f7fc;">
+
+<section id="donate" class="center" style="background:#f3f7fc;">
   <div class="eyebrow">MAKE A DIFFERENCE</div>
   <h2>Give Hope. Change a Life.</h2>
 
@@ -181,9 +185,8 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
    <p>We aim to work with verified humanitarian partners and accountable organizations.</p>
   </div>
  </div>
- 
 </section>
- 
+
 <section id="help" class="center">
  <div class="eyebrow">Be Part of the Change</div>
  <h2>How Can You Help?</h2>
@@ -205,9 +208,8 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
    <p>Share the message that every child deserves a future.</p>
   </div>
  </div>
-
 </section>
- 
+
 <section id="founder" style="background:linear-gradient(180deg,#f3f8ff,#ffffff);padding:85px 8%;">
 
   <div style="max-width:850px;margin:0 auto;text-align:center;">
@@ -263,6 +265,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
     </div>
   </div>
 </section>
+
 <section class="story">
  <h2>A Future Filled With Hope</h2>
  <p>We want to build more than a website. We want to build a project where kindness is supported by honesty, and every contribution can be accounted for.</p>
@@ -273,8 +276,18 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
 <footer>
  <strong>HOPE FOR UKRAINE</strong>
  <p>Compassion. Dignity. Transparency.</p>
+
+ <p style="margin-top:20px;">
+   Contact Us:
+   <a href="mailto:hhmaxim24@gmail.com"
+      style="color:#ffd75a;text-decoration:none;font-weight:bold;">
+      hhmaxim24@gmail.com
+   </a>
+ </p>
+
  <small>© 2026 Hope for Ukraine. Humanitarian project under development.</small>
 </footer>
+
 <script>
 function copyDonationAddress() {
   const address = document.getElementById("walletAddress").innerText;
@@ -317,19 +330,19 @@ async function updateDonations() {
       throw new Error("Invalid donation total");
     }
 
-   document.getElementById("totalDonations").textContent =
-  "$" + donations.toFixed(2);
+    document.getElementById("totalDonations").textContent =
+      "$" + donations.toFixed(2);
 
-document.getElementById("totalSpending").textContent = "$0.00";
+    document.getElementById("totalSpending").textContent = "$0.00";
 
-const balance = Number(data.availableBalance);
+    const balance = Number(data.availableBalance);
 
-if (!Number.isFinite(balance)) {
-  throw new Error("Invalid wallet balance");
-}
+    if (!Number.isFinite(balance)) {
+      throw new Error("Invalid wallet balance");
+    }
 
-document.getElementById("availableBalance").textContent =
-  "$" + balance.toFixed(2);
+    document.getElementById("availableBalance").textContent =
+      "$" + balance.toFixed(2);
 
   } catch (error) {
     console.error("Donation update failed:", error);
@@ -341,3 +354,5 @@ setInterval(updateDonations, 60000);
 </script>
 </body>
 </html>
+```
+:::
