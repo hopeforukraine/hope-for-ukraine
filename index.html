@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -43,6 +44,57 @@ h2{font-size:34px;line-height:1.2;margin-bottom:16px}
 footer{background:#0b2443;color:#dce8f8;padding:35px 8%;text-align:center}
 footer strong{color:white}
 footer small{display:block;margin-top:10px;color:#aabbd2}
+
+.emotional-section{
+background:linear-gradient(180deg,#ffffff 0%,#f3f8ff 100%);
+padding:80px 8%;
+}
+.emotional-content{
+max-width:850px;
+margin:0 auto;
+text-align:center;
+}
+.emotional-section h2{
+color:#173b63;
+font-size:clamp(29px,4vw,42px);
+font-weight:800;
+line-height:1.25;
+margin:0 auto 30px;
+}
+.emotional-section p{
+color:#52647c;
+font-size:16px;
+line-height:1.95;
+margin:18px auto;
+}
+.emotional-section .final-message{
+color:#173b63;
+font-size:19px;
+font-weight:800;
+margin-top:28px;
+}
+.transparency-section h2{
+font-weight:800;
+}
+.transparency-section .financial-intro{
+font-size:16px;
+line-height:1.9;
+color:#52647c;
+max-width:760px;
+margin:0 auto 18px;
+}
+.transparency-section .financial-commitment{
+max-width:760px;
+margin:30px auto 0;
+color:#52647c;
+font-size:15px;
+line-height:1.9;
+}
+.transparency-section .financial-commitment strong{
+color:#173b63;
+font-weight:800;
+}
+
 @media(max-width:750px){
  header{padding:15px 5%;height:auto;flex-wrap:wrap;gap:12px}
  nav{width:100%;display:flex;flex-wrap:wrap;gap:12px}
@@ -51,11 +103,13 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
  section{padding:60px 6%}
  .cards,.stats{grid-template-columns:1fr}
  h2{font-size:29px}
- }
+ .emotional-section{padding:60px 6%}
+}
 </style>
 </head>
 <body>
- <div style="width:100%; margin:0;">
+
+<div style="width:100%; margin:0;">
   <img src="children-of-ukraine.jpg.png"
        alt="Children of Ukraine"
        style="width:100%; height:auto; object-fit:contain; display:block; background:#f5f5f5;">
@@ -72,15 +126,72 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
  </nav>
 </header>
 
-<section id="transparency" style="background:linear-gradient(180deg,#f3f8ff 0%,#ffffff 100%);padding:75px 20px;text-align:center;">
-  <p style="color:#d6a51d;font-weight:800;letter-spacing:4px;font-size:14px;margin-bottom:14px;">TRUST MATTERS</p>
+<!-- EMOTIONAL MESSAGE -->
+<section class="emotional-section">
+  <div class="emotional-content">
+
+    <p style="color:#d6a51d;font-weight:800;letter-spacing:3px;font-size:13px;">
+      A MESSAGE OF HOPE
+    </p>
+
+    <h2>Behind Every Child's Eyes, There Is a Dream</h2>
+
+    <p>
+      Some children dream of toys, birthday parties, and carefree days.
+      Others simply dream of a safe night, a warm home, and a tomorrow without fear.
+    </p>
+
+    <p>
+      No child should have to grow up surrounded by the sounds of war,
+      uncertainty, and loss.
+    </p>
+
+    <p>
+      Behind every headline about Ukraine are children with innocent hearts,
+      unfinished dreams, and futures that deserve a chance.
+    </p>
+
+    <p>
+      They did not choose this war.
+      <strong>They should not have to carry its burden alone.</strong>
+    </p>
+
+    <p>
+      We may not be able to change the past, but together,
+      we can help create a brighter future.
+    </p>
+
+    <p class="final-message">
+      Because no child's dreams should ever be buried beneath the ruins of war.
+    </p>
+
+  </div>
+</section>
+
+<!-- FINANCIAL TRANSPARENCY -->
+<section id="transparency" class="transparency-section"
+style="background:linear-gradient(180deg,#f3f8ff 0%,#ffffff 100%);padding:75px 20px;text-align:center;">
+
+  <p style="color:#d6a51d;font-weight:800;letter-spacing:4px;font-size:14px;margin-bottom:14px;">
+    TRUST MATTERS
+  </p>
 
   <h2 style="font-size:clamp(28px,4vw,42px);line-height:1.2;color:#173b63;margin:0 auto 18px;max-width:850px;">
-    Every Contribution Should Be Accountable
+    Financial Transparency
   </h2>
 
-  <p style="font-size:16px;line-height:1.8;color:#64748b;max-width:700px;margin:0 auto 42px;">
-    We believe supporters deserve clear information about where their contributions go.
+  <p class="financial-intro">
+    <strong>Transparency is one of the core principles of Hope for Ukraine.</strong>
+    All donations received and documented expenses will be reported clearly and honestly.
+  </p>
+
+  <p class="financial-intro">
+    As this initiative is newly established, no donations have been received
+    and no funds have been spent so far.
+  </p>
+
+  <p style="font-weight:800;color:#173b63;font-size:17px;margin:28px auto 12px;">
+    Current Financial Status
   </p>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;max-width:1100px;margin:0 auto;">
@@ -101,8 +212,15 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
     </div>
 
   </div>
+
+  <p class="financial-commitment">
+    <strong>Our commitment is to maintain accurate and transparent financial records</strong>
+    as the project develops, so supporters can follow the status of donations and documented spending.
+  </p>
+
 </section>
 
+<!-- DONATION -->
 <section id="donate" class="center" style="background:#f3f7fc;">
   <div class="eyebrow">MAKE A DIFFERENCE</div>
   <h2>Give Hope. Change a Life.</h2>
@@ -153,6 +271,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
 </section>
 
 <main>
+
 <section class="hero">
  <div class="hero-content">
   <div class="eyebrow">Together, We Can Make a Difference</div>
@@ -268,6 +387,7 @@ footer small{display:block;margin-top:10px;color:#aabbd2}
  <p>We want to build more than a website. We want to build a project where kindness is supported by honesty, and every contribution can be accounted for.</p>
  <p><strong>One act of kindness can make a difference.</strong></p>
 </section>
+
 </main>
 
 <footer>
@@ -349,7 +469,6 @@ async function updateDonations() {
 updateDonations();
 setInterval(updateDonations, 60000);
 </script>
+
 </body>
 </html>
-```
-:::
